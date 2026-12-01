@@ -1,2 +1,2 @@
-# Virtual-Internship---App-Development
+Virtual-Internship
 Internship tasks
